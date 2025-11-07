@@ -10,7 +10,7 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
 
-  const navigate = useNavigation();
+  
 
   return (
     <motion.header 
@@ -51,14 +51,17 @@ const Header = () => {
             >
               Events
             </Link>
+            
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="bg-luxury-gold text-luxury-dark px-6 py-2 rounded-full font-semibold flex items-center space-x-2"
-              onClick={()=> navigate('/events')}
+              
             >
               <Calendar className="w-4 h-4" />
-              <span>Book Now</span>
+              <Link to='/events'>
+                  <span>Book Now</span>
+              </Link>
             </motion.button>
           </div>
 
