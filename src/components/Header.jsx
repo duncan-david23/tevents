@@ -29,7 +29,7 @@ const Header = () => {
               <Crown className="w-6 h-6 text-luxury-dark" />
             </motion.div>
             <span className="text-xl font-display font-bold gold-gradient">
-              Tiger Events House
+              Tyga Events House
             </span>
           </Link>
 
